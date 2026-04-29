@@ -1,0 +1,5 @@
+{
+  "name": "FCW LEADS - CRM Inteligente",
+  "description": "A personalized welcome app showing user's name, current city, and real-time temperature.",
+  "requestFramePermissions": ["geolocation"]
+}

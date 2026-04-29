@@ -1,0 +1,595 @@
+{
+  "users": [],
+  "leads": [
+    {
+      "name": "Interage Apoio Administrativo a Condomínios Ltda",
+      "address": "R. Lourenço Pinto, 215 - Sala 4 - Centro, Curitiba - PR, 80010-160, Brasil",
+      "phone": "(41) 3044-9393",
+      "distance": "1.2 km",
+      "category": "Apoio Administrativo a Condomínios",
+      "instagram": "",
+      "facebook": "",
+      "gmb": "https://maps.google.com/?cid=12335428079441343798",
+      "id": "lead-1774532117937-4r4ww4g1g",
+      "whatsapp": "(41) 3044-9393",
+      "segment": "B2B",
+      "notes": "",
+      "score": "MORNO",
+      "imageUrl": "https://picsum.photos/400/300?random=0.3654796530269353",
+      "salesScript": "Apresente a FCW como a parceira completa que simplifica as compras da empresa em um só lugar.",
+      "contactedAt": "2026-03-26T13:35:25.272Z",
+      "contactedById": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "contactedByName": "Juliana"
+    },
+    {
+      "name": "Lucky Pet: Fabricante e Distribuidor de Produtos para Cães e Gatos",
+      "address": "R. Des. José Pachêco Júnior, 135 - Pilarzinho, Curitiba - PR, 80520-640, Brasil",
+      "phone": "(41) 99833-5651",
+      "distance": "4.6 km",
+      "category": "Fabricante e Distribuidor de Produtos Pet",
+      "instagram": "",
+      "facebook": "",
+      "gmb": "https://maps.google.com/?cid=4280343848985355127",
+      "id": "lead-1774531372517-nfv296843",
+      "whatsapp": "(41) 99833-5651",
+      "segment": "B2B",
+      "notes": "",
+      "score": "MORNO",
+      "imageUrl": "https://picsum.photos/400/300?random=0.7898304111821985",
+      "salesScript": "Apresente a FCW como a parceira completa que simplifica as compras da empresa em um só lugar.",
+      "contactedAt": "2026-03-26T13:23:00.918Z",
+      "contactedById": "e9263c2f-4ed3-4a5e-974a-837e3627fcbe",
+      "contactedByName": "Josue"
+    },
+    {
+      "name": "JC Administração Empresarial",
+      "address": "Praça Zacarias, 80 - Centro, Curitiba - PR, 80020-000, Brasil",
+      "phone": "(41) 3085-9748",
+      "distance": "1.2 km",
+      "category": "Consultoria",
+      "instagram": "",
+      "facebook": "",
+      "gmb": "https://maps.google.com/?cid=14013802457092543371",
+      "id": "lead-1774533002981-yv8bvmiw9",
+      "whatsapp": "(41) 3085-9748",
+      "segment": "B2B",
+      "notes": "",
+      "score": "MORNO",
+      "imageUrl": "https://picsum.photos/400/300?random=0.4896951543663228",
+      "salesScript": "Apresente a FCW como a parceira completa que simplifica as compras da empresa em um só lugar.",
+      "contactedAt": "2026-03-26T13:50:16.470Z",
+      "contactedById": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "contactedByName": "Juliana"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-1774532891837",
+      "timestamp": "2026-03-26T13:48:11.837Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532889254",
+      "timestamp": "2026-03-26T13:48:09.254Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532886707",
+      "timestamp": "2026-03-26T13:48:06.707Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532771074",
+      "timestamp": "2026-03-26T13:46:11.074Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774532623119",
+      "timestamp": "2026-03-26T13:43:43.119Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532441243",
+      "timestamp": "2026-03-26T13:40:41.243Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532438584",
+      "timestamp": "2026-03-26T13:40:38.584Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532435523",
+      "timestamp": "2026-03-26T13:40:35.523Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532432033",
+      "timestamp": "2026-03-26T13:40:32.033Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532126093",
+      "timestamp": "2026-03-26T13:35:26.093Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Salvou lead em Meus Leads: Interage Apoio Administrativo a Condomínios Ltda"
+    },
+    {
+      "id": "log-1774532117937",
+      "timestamp": "2026-03-26T13:35:17.937Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "BUSCA",
+      "details": "Minerou 5 leads REAIS de: administraçao (Empresas B2B, Raio 100km)"
+    },
+    {
+      "id": "log-1774531725051",
+      "timestamp": "2026-03-26T13:28:45.051Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774531720985",
+      "timestamp": "2026-03-26T13:28:40.985Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774531720001",
+      "timestamp": "2026-03-26T13:28:40.001Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774531716092",
+      "timestamp": "2026-03-26T13:28:36.092Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774531704978",
+      "timestamp": "2026-03-26T13:28:24.978Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774531686071",
+      "timestamp": "2026-03-26T13:28:06.071Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774531636122",
+      "timestamp": "2026-03-26T13:27:16.122Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774531611205",
+      "timestamp": "2026-03-26T13:26:51.205Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774531598444",
+      "timestamp": "2026-03-26T13:26:38.444Z",
+      "userId": "e9263c2f-4ed3-4a5e-974a-837e3627fcbe",
+      "userName": "Josue",
+      "action": "LOGIN",
+      "details": "Iniciou sessão"
+    },
+    {
+      "id": "log-1774531576142",
+      "timestamp": "2026-03-26T13:26:16.142Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774531526096",
+      "timestamp": "2026-03-26T13:25:26.096Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774531521143",
+      "timestamp": "2026-03-26T13:25:21.143Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774531381954",
+      "timestamp": "2026-03-26T13:23:01.954Z",
+      "userId": "e9263c2f-4ed3-4a5e-974a-837e3627fcbe",
+      "userName": "Josue",
+      "action": "ABORDAGEM",
+      "details": "Salvou lead em Meus Leads: Lucky Pet: Fabricante e Distribuidor de Produtos para Cães e Gatos"
+    },
+    {
+      "id": "log-1774531372517",
+      "timestamp": "2026-03-26T13:22:52.517Z",
+      "userId": "e9263c2f-4ed3-4a5e-974a-837e3627fcbe",
+      "userName": "Josue",
+      "action": "BUSCA",
+      "details": "Minerou 5 leads REAIS de: pet (Empresas B2B, Raio 100km)"
+    },
+    {
+      "id": "log-1774530950013",
+      "timestamp": "2026-03-26T13:15:50.013Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530914960",
+      "timestamp": "2026-03-26T13:15:14.960Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530909948",
+      "timestamp": "2026-03-26T13:15:09.948Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530785003",
+      "timestamp": "2026-03-26T13:13:05.003Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530780012",
+      "timestamp": "2026-03-26T13:13:00.012Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530671722",
+      "timestamp": "2026-03-26T13:11:11.722Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530667332",
+      "timestamp": "2026-03-26T13:11:07.332Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530665166",
+      "timestamp": "2026-03-26T13:11:05.166Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Local"
+    },
+    {
+      "id": "log-1774530664029",
+      "timestamp": "2026-03-26T13:11:04.030Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530662908",
+      "timestamp": "2026-03-26T13:11:02.908Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Local"
+    },
+    {
+      "id": "log-1774530661745",
+      "timestamp": "2026-03-26T13:11:01.745Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530635404",
+      "timestamp": "2026-03-26T13:10:35.404Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530601582",
+      "timestamp": "2026-03-26T13:10:01.582Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530595322",
+      "timestamp": "2026-03-26T13:09:55.322Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530577116",
+      "timestamp": "2026-03-26T13:09:37.116Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530574791",
+      "timestamp": "2026-03-26T13:09:34.791Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Expert"
+    },
+    {
+      "id": "log-1774530573600",
+      "timestamp": "2026-03-26T13:09:33.600Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Expert"
+    },
+    {
+      "id": "log-1774530572490",
+      "timestamp": "2026-03-26T13:09:32.490Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530570096",
+      "timestamp": "2026-03-26T13:09:30.096Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530565068",
+      "timestamp": "2026-03-26T13:09:25.068Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Local"
+    },
+    {
+      "id": "log-1774530563859",
+      "timestamp": "2026-03-26T13:09:23.859Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530560128",
+      "timestamp": "2026-03-26T13:09:20.128Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530558950",
+      "timestamp": "2026-03-26T13:09:18.950Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Expert"
+    },
+    {
+      "id": "log-1774530557712",
+      "timestamp": "2026-03-26T13:09:17.712Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530556558",
+      "timestamp": "2026-03-26T13:09:16.558Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Expert"
+    },
+    {
+      "id": "log-1774530555325",
+      "timestamp": "2026-03-26T13:09:15.325Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530535448",
+      "timestamp": "2026-03-26T13:08:55.448Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530531653",
+      "timestamp": "2026-03-26T13:08:51.653Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Salvou lead em Meus Leads: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530522424",
+      "timestamp": "2026-03-26T13:08:42.424Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Serviços"
+    },
+    {
+      "id": "log-1774530517582",
+      "timestamp": "2026-03-26T13:08:37.582Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530516382",
+      "timestamp": "2026-03-26T13:08:36.382Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Salvou lead em Meus Leads: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Expert"
+    },
+    {
+      "id": "log-1774530515156",
+      "timestamp": "2026-03-26T13:08:35.156Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Salvou lead em Meus Leads: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Local"
+    },
+    {
+      "id": "log-1774530512895",
+      "timestamp": "2026-03-26T13:08:32.895Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530511661",
+      "timestamp": "2026-03-26T13:08:31.661Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Salvou lead em Meus Leads: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530506403",
+      "timestamp": "2026-03-26T13:08:26.403Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Visualizou lead: ADMINISTRACAO CURITIBA COLOMBO BOQUEIRAO Real"
+    },
+    {
+      "id": "log-1774530486928",
+      "timestamp": "2026-03-26T13:08:06.928Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "BUSCA",
+      "details": "Minerou 100 leads REAIS de: administracao curitiba colombo boqueirao (Empresas B2B, Raio 100km)"
+    },
+    {
+      "id": "log-1774532944625",
+      "timestamp": "2026-03-26T13:49:04.625Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532949935",
+      "timestamp": "2026-03-26T13:49:09.935Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774532959419",
+      "timestamp": "2026-03-26T13:49:19.419Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "DELETE_LEAD",
+      "details": "Excluiu lead do histórico"
+    },
+    {
+      "id": "log-1774533002982",
+      "timestamp": "2026-03-26T13:50:02.982Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "BUSCA",
+      "details": "Minerou 5 leads REAIS de: administraçao (Empresas B2B, Raio 100km)"
+    },
+    {
+      "id": "log-1774533017520",
+      "timestamp": "2026-03-26T13:50:17.520Z",
+      "userId": "f5501cc3-5b92-4e2e-8d6b-6a9790b5dbed",
+      "userName": "Juliana",
+      "action": "ABORDAGEM",
+      "details": "Salvou lead em Meus Leads: JC Administração Empresarial"
+    }
+  ]
+}

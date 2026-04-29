@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FCW LEADS - CRM Inteligente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-blue': '#0072CE',
+              'brand-yellow': '#FDB913',
+              'brand-dark': '#0f172a',
+              'brand-light': '#F8FAFC',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: 0 },
+                '100%': { opacity: 1 }
+              },
+              slide: {
+                '0%': { transform: 'translateX(-100%)' },
+                '100%': { transform: 'translateX(100%)' }
+              },
+              float3d: {
+                '0%, 100%': { transform: 'translateY(0) rotateX(0) rotateY(0)' },
+                '50%': { transform: 'translateY(-10px) rotateX(5deg) rotateY(5deg)' }
+              },
+              'pulse-slow': {
+                '0%, 100%': { opacity: 1 },
+                '50%': { opacity: 0.5 },
+              },
+              'float': {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              },
+              'gradient-xy': {
+                '0%, 100%': {
+                  'background-position': '0% 50%'
+                },
+                '50%': {
+                  'background-position': '100% 50%'
+                }
+              }
+            },
+            animation: {
+              'fade-in': 'fade-in 1.5s ease-out forwards',
+              'scanning': 'slide 2s linear infinite',
+              'float-3d': 'float3d 3s ease-in-out infinite',
+              'pulse-slow': 'pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 6s ease-in-out infinite',
+              'gradient-xy': 'gradient-xy 15s ease infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <script type="module" src="/index.tsx"></script>
+    <style>
+      body { background-color: #F8FAFC; margin: 0; }
+      #root { min-height: 100vh; }
+    </style>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <div id="modal-root"></div>
+</body>
+</html>
